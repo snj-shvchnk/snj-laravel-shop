@@ -83,7 +83,7 @@ class CatalogController extends Controller
             ->with('success', "Категорію «{$name}» видалено.");
     }
 
-    public function destroyProduct(Product $product): RedirectResponse
+    public function destroyProduct(Request $request, Product $product): RedirectResponse
     {
         $name = $product->name;
         $categoryId = $product->category_id;
@@ -91,7 +91,7 @@ class CatalogController extends Controller
         $this->productService->delete($product);
 
         return redirect()
-            ->route('catalog.index', $this->catalogService->redirectParams(request(), $categoryId))
+            ->route('catalog.index', $this->catalogService->redirectParams($request, $categoryId))
             ->with('success', "Товар «{$name}» видалено.");
     }
 }
