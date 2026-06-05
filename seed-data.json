@@ -1,0 +1,40 @@
+{
+  "categories": [
+    { "name": "Електроніка", "slug": "elektronika" },
+    { "name": "Одяг та взуття", "slug": "odyag-ta-vzuttya" },
+    { "name": "Продукти харчування", "slug": "produkty-kharchuvannya" },
+    { "name": "Дім і сад", "slug": "dim-i-sad" },
+    { "name": "Книги та канцтовари", "slug": "knyhy-ta-kantstovary" }
+  ],
+  "products": [
+    { "name": "Бездротові навушники Sony WH-CH520", "sku": "SKU-EL-001", "price": 2499.00, "category": "elektronika" },
+    { "name": "Смарт-годинник Xiaomi Band 9", "sku": "SKU-EL-002", "price": 1899.00, "category": "elektronika" },
+    { "name": "Powerbank Baseus 20000 mAh", "sku": "SKU-EL-003", "price": 1299.00, "category": "elektronika" },
+    { "name": "USB-C кабель braided 2 м", "sku": "SKU-EL-004", "price": 349.00, "category": "elektronika" },
+    { "name": "Bluetooth колонка JBL Go 4", "sku": "SKU-EL-005", "price": 2799.00, "category": "elektronika" },
+
+    { "name": "Футболка бавовняна чоловіча", "sku": "SKU-OD-001", "price": 599.00, "category": "odyag-ta-vzuttya" },
+    { "name": "Джинси slim fit сині", "sku": "SKU-OD-002", "price": 1499.00, "category": "odyag-ta-vzuttya" },
+    { "name": "Кросівки білі повсякденні", "sku": "SKU-OD-003", "price": 2199.00, "category": "odyag-ta-vzuttya" },
+    { "name": "Шкарпетки cotton набір 3 пари", "sku": "SKU-OD-004", "price": 249.00, "category": "odyag-ta-vzuttya" },
+    { "name": "Куртка демісезонна чоловіча", "sku": "SKU-OD-005", "price": 3299.00, "category": "odyag-ta-vzuttya" },
+
+    { "name": "Кава зерниста Lavazza 1 кг", "sku": "SKU-KH-001", "price": 899.00, "category": "produkty-kharchuvannya" },
+    { "name": "Оливкова олія extra virgin 0.5 л", "sku": "SKU-KH-002", "price": 389.00, "category": "produkty-kharchuvannya" },
+    { "name": "Мед акацієвий 500 г", "sku": "SKU-KH-003", "price": 320.00, "category": "produkty-kharchuvannya" },
+    { "name": "Шоколад темний 85% 100 г", "sku": "SKU-KH-004", "price": 89.00, "category": "produkty-kharchuvannya" },
+    { "name": "Макарони Barilla Spaghetti 500 г", "sku": "SKU-KH-005", "price": 65.00, "category": "produkty-kharchuvannya" },
+
+    { "name": "Лампа настільна LED", "sku": "SKU-DM-001", "price": 749.00, "category": "dim-i-sad" },
+    { "name": "Набір керамічного посуду 16 предметів", "sku": "SKU-DM-002", "price": 1899.00, "category": "dim-i-sad" },
+    { "name": "Органайзер для шкафу 6 секцій", "sku": "SKU-DM-003", "price": 459.00, "category": "dim-i-sad" },
+    { "name": "Ковдра двоспальна зимова", "sku": "SKU-DM-004", "price": 2299.00, "category": "dim-i-sad" },
+    { "name": "Набір рушників бавовняних 4 шт", "sku": "SKU-DM-005", "price": 899.00, "category": "dim-i-sad" },
+
+    { "name": "Кобзар (Тарас Шевченко)", "sku": "SKU-KN-001", "price": 250.00, "category": "knyhy-ta-kantstovary" },
+    { "name": "Блокнот A5 у лінійку", "sku": "SKU-KN-002", "price": 79.00, "category": "knyhy-ta-kantstovary" },
+    { "name": "Ручка gel синя", "sku": "SKU-KN-003", "price": 45.00, "category": "knyhy-ta-kantstovary" },
+    { "name": "Енциклопедія тварин України", "sku": "SKU-KN-004", "price": 450.00, "category": "knyhy-ta-kantstovary" },
+    { "name": "Календар настінний 2026", "sku": "SKU-KN-005", "price": 120.00, "category": "knyhy-ta-kantstovary" }
+  ]
+}
